@@ -1,5 +1,32 @@
 # Release History
 
+## v4.1.0
+
+Release Date: 2026-12-11
+
+### **Enhancements**
+
+- **New Drivers and Enhancements**
+  - Added support for the AB SLC 5/05 driver. 
+  - The Siemens S7 driver now supports OB addresses and DWORD bit addresses. 
+  - The AB 5000 driver now supports reading fixed device attributes; it can also read data directly from devices such as the E300 (bypassing the PLC). 
+  - Core tags now include tag-level metadata, with optional timestamp and quality fields; these are transmitted alongside the tag data. 
+  - Core tags now support an "AUTO" configuration type. Currently, this is supported by the following drivers: AB 5000, OPC UA, OPC DA, Modbus TCP, and FINS TCP/UDP.
+
+- **Northbound Enhancements**
+  - Added a new northbound application, MQTT v2, which supports flexible, custom data structure transmission—consolidating tag data, static device attributes, and device status information. 
+  - Northbound nodes can now be duplicated, and specific nodes can be selected for export.
+
+- **Other Enhancements**
+  - Southbound devices now support the configuration of static, device-level attributes (e.g., geographic location, device model). 
+  - Optimized process management: The `neuronex` process will no longer terminate if the `neuron` or `eKuiper` processes exit, facilitating easier maintenance and management. 
+  - Frontend improvements: Multi-field sorting is now supported across several pages, including the tag list, data monitoring, device group, and northbound node subscription pages. 
+  - Added support for an MQTT management channel, allowing IoT management platforms (such as ThingsNeural/Edge Manager) to manage EMQX Neuron. 
+  - The built-in trial license now includes 100 free tags, increased from 30.
+
+### **Fixes**
+- Resolved an issue where write operations to an OPC UA Server (via the southbound interface) would occasionally fail.
+
 ## v3.9.5
 
 Release Date: 2026-11-26

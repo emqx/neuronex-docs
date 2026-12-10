@@ -1,12 +1,12 @@
 # Licensing
 
-EMQX Neuron (formerly NeuronEX) works as soon as it is installed: it ships with a **permanent free license** covering 30 data tags. You only need a trial or commercial license once you exceed that quota or want the full data processing capability.
+EMQX Neuron (formerly NeuronEX) works as soon as it is installed: it ships with a **permanent free license** covering 100 data tags. You only need a trial or commercial license once you exceed that quota or want the full data processing capability.
 
 ## Quota comparison
 
 | <div style="width:100pt">Item</div> | Free (built in) | Trial | Commercial |
 | --- | --- | --- | --- |
-| Data tags | 30 | 1,000 | Per purchase |
+| Data tags | 100 | 1,000 | Per purchase |
 | Validity | Permanent | 15 days | Per subscription term |
 | Data processing | Testing only — **each rule stops automatically after 60 minutes** | Full | Full |
 | CNC drivers | Not included | Included | Included |
@@ -17,7 +17,7 @@ The software itself can be downloaded from the [EMQ website](https://www.emqx.co
 
 ## What the free quota covers
 
-The built-in license covers most standard southbound drivers and northbound applications — Modbus, OPC UA, Siemens and Mitsubishi PLCs, EtherNet/IP, IEC 60870, IEC 61850, BACnet, DL/T645, MQTT, Sparkplug B, and more — all usable within the 30-tag limit at no cost.
+The built-in license covers most standard southbound drivers and northbound applications — Modbus, OPC UA, Siemens and Mitsubishi PLCs, EtherNet/IP, IEC 60870, IEC 61850, BACnet, DL/T645, MQTT, Sparkplug B, and more — all usable within the 100-tag limit at no cost.
 
 ::: tip Note
 **CNC drivers such as Fanuc Focas Ethernet and Mitsubishi CNC are not part of the permanent free quota.** [Contact us](https://www.emqx.com/en/contact?product=neuronex) if you need them.
@@ -97,8 +97,8 @@ EMQX Neuron installed in Docker or another container has an empty hardware token
 
 When a license expires, core EMQX Neuron functions stop: data collection and forwarding halt, and the instance does not fall back to the default free license.
 
-The console stays accessible. Upload a new license file to restore service — the procedure is the same as the first install, the new license replaces the old one, and there is no need to remove the old license first. If a new license is not available yet, [reset to the free license](#resetting-to-the-free-license) to keep running within the 30-tag quota.
+The console stays accessible. Upload a new license file to restore service — the procedure is the same as the first install, the new license replaces the old one, and there is no need to remove the old license first. If a new license is not available yet, [reset to the free license](#resetting-to-the-free-license) to keep running within the 100-tag quota.
 
 ## Resetting to the free license
 
-On **Administration → License**, click `Reset License` to restore the built-in permanent 30-tag free license.
+On **Administration → License**, click `Reset License` to restore the built-in permanent 100-tag free license.

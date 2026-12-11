@@ -21,7 +21,7 @@
   - 南向设备增加支持配置设备级别的静态属性，如设备地理位置，设备型号。
   - 进程管理方式优化：neuron或者ekuiper进程退出时,neuronex进程不退出，便于维护管理。
   - 前端优化：多个页面支持多字段排序，包括点位列表页面，数据监控页面，设备组页面，北向节点订阅页面
-  - 支持配置MQTT管理通道，IoT管理平台如。ThingsNeural/Edge Manager可通过它管理EMQX Neuron。
+  - 支持配置MQTT管理通道，IoT管理平台如ThingsNeural/Edge Manager可通过它管理EMQX Neuron。
   - 系统自带试用License，免费点位由30调整为100.
 
 ### **修复**

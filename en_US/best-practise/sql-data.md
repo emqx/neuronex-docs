@@ -243,7 +243,10 @@ This demonstrates how to achieve efficient incremental polling using a timestamp
 
 First, we need to create an MQTT connector. On the **Data Processing -> Configuration** page, create a new connector, select MQTT, and fill in the following:
 
-- **Broker Address**: `tcp://broker.emqx.io:1883`. Other fields can be left as default.
+- **Broker Address**: `tcp://broker.emqx.io:1883`.
+- **Username**: `<your-username>`. Use a unique, hard-to-guess username, for example a long random string, and use the same username in all clients that need to exchange messages.
+
+Other fields can be left as default.
 
 ![mysql](./_assets/mqtt-connector-2-en.png)
 ![mysql](./_assets/mqtt-connector-1-en.png)
@@ -269,7 +272,7 @@ The rule will be in a running state after creation.
 
 ![mysql](./_assets/mqtt-sink-rule-en.png)
 
-We can use the MQTTX client to subscribe to the topic `topic/mysql` to see if the data is being sent to EMQX. First, let's insert several more records into the database.
+We can use the MQTTX client, connected to `broker.emqx.io` with the same username as the connector, to subscribe to the topic `topic/mysql` to see if the data is being sent to EMQX. First, let's insert several more records into the database.
 
 ```sql
 INSERT INTO DeviceData (Time, DeviceName, Current, Voltage) VALUES ('2025-07-23 09:00:30', 'moter_c', 601, 701);

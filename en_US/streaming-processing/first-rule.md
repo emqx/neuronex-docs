@@ -32,13 +32,14 @@ In the **Actions** area, click `Add` and choose **MQTT**:
 | --- | --- |
 | MQTT broker address | `broker.emqx.io` |
 | Port | `1883` |
+| Username | `<your-username>`. Use a unique, hard-to-guess username, for example a long random string, and use the same username in all clients that need to exchange messages. |
 | MQTT topic | Use the dynamic topic <code v-pre>{{.node_name}}/{{.group_name}}</code> so results are split by source |
 
 Submit, and the rule starts running.
 
 ## Step 4 · Check the result
 
-In this example the data comes from the `group-1` group on the `modbus-tcp` node, so the dynamic topic resolves to `modbus-tcp/group-1`. Subscribe to it in MQTTX:
+In this example the data comes from the `group-1` group on the `modbus-tcp` node, so the dynamic topic resolves to `modbus-tcp/group-1`. Subscribe to it in MQTTX, connected to `broker.emqx.io` with the same username as the action:
 
 ![mqtt-result](./_assets/mqtt-result.png)
 

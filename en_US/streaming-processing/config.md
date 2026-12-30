@@ -48,7 +48,7 @@ This section takes the Protobuf format as an example to explain how to set the c
 
 Before starting the hands-on operation, you need to prepare the following environment:
 
-- MQTT broker for data transmission. This tutorial uses the MQTT server located at `tcp://broker.emqx.io:1883`. `broker.emqx.io` is a public MQTT provided by [EMQ](https://www.emqx.com/en) server.
+- MQTT broker for data transmission. This tutorial uses the MQTT server located at `tcp://broker.emqx.io:1883`. `broker.emqx.io` is a public MQTT provided by [EMQ](https://www.emqx.com/en) server. Set a username in the MQTT sink and in your MQTT client, for example `<your-username>`. Use a unique, hard-to-guess username, for example a long random string, and use the same username in all clients that need to exchange messages.
 - MQTT client for observing results, such as [MQTTX](https://mqttx.app/)
 - A schema .so file. EMQX Neuron supports dynamic and static parsing: dynamic parsing only needs the proto file uploaded when the schema is registered; static parsing is for cases where parsing performance matters and requires a parsing plugin to be built first, see [Build a static parsing plugin](#build-a-static-parsing-plugin).
 

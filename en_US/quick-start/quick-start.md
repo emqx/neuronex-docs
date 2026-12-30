@@ -134,6 +134,7 @@ The application configuration page opens automatically:
 | --- | --- |
 | Broker address | `broker.emqx.io` (the public EMQX broker) |
 | Broker port | `1883` |
+| Username | `<your-username>`. Use a unique, hard-to-guess username, for example a long random string, and use the same username in all clients that need to exchange messages. |
 
 After you submit, the application card moves to **Running**.
 
@@ -150,7 +151,7 @@ Data is reported per **group**, so you choose which groups to publish. On the MQ
 
 ### Verify with an MQTT client
 
-Open MQTTX, create a connection (Host `broker.emqx.io`, Port `1883`), and subscribe to the topic you noted:
+Open MQTTX, create a connection (Host `broker.emqx.io`, Port `1883`, and the same Username as the MQTT application), and subscribe to the topic you noted:
 
 ![mqttx](./_assets/mqttx.png)
 

@@ -47,7 +47,7 @@ Configure the ModbusTCP southbound driver **modbus1** in EMQX Neuron, with group
 
 **2) Configure northbound MQTT application**
 
-Create a new northbound MQTT application in EMQX Neuron. In the application configuration, you can use the default **Write Request Topic** `/neuron/HgihrB/write/req` and **Write Response Topic** `/neuron/HgihrB/write/resp` to receive MQTT control commands, as shown below. In this example, we use EMQ's public MQTT server `broker.emqx.io` as the MQTT Broker.
+Create a new northbound MQTT application in EMQX Neuron. In the application configuration, you can use the default **Write Request Topic** `/neuron/HgihrB/write/req` and **Write Response Topic** `/neuron/HgihrB/write/resp` to receive MQTT control commands, as shown below. In this example, we use EMQ's public MQTT server `broker.emqx.io` as the MQTT Broker. Set **Username** to your own username, for example `<your-username>`. Use a unique, hard-to-guess username, for example a long random string, and use the same username in all clients that need to exchange messages.
 
 ![mqtt-control-2-en](./_assets/mqtt-control-2-en.png)
 
@@ -57,7 +57,7 @@ Since we are using EMQ's public MQTT server `broker.emqx.io` as the MQTT Broker,
 
 **4) MQTTX Configuration**
 
-Add a new connection in MQTTX to connect to the public MQTT server `broker.emqx.io`.
+Add a new connection in MQTTX to connect to the public MQTT server `broker.emqx.io`. Set **Username** to the same username as in the northbound MQTT application.
 
 ![mqtt-control-3](./_assets/mqtt-control-3.png)
 

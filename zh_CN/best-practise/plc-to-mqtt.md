@@ -208,7 +208,9 @@ docker run -d --name neuronex -p 8085:8085 --log-opt max-size=100m --privileged=
 
    - 客户端 **ID**：`neuron-client-001`（可选）
 
-   - 用户名/密码：留空（公共 **Broker** 无需认证）
+   - 用户名：`<your-username>`。请使用唯一且难以猜测的用户名，例如一个较长的随机字符串，并在所有需要互相收发消息的客户端中使用同一用户名。
+
+   - 密码：留空（公共 **Broker** 无需认证）
 
 2. 点击「**提交**」，应用状态会变为「**运行中**」。
 
@@ -237,6 +239,8 @@ docker run -d --name neuronex -p 8085:8085 --log-opt max-size=100m --privileged=
    - **Host**：`broker.emqx.io`
 
    - **Port**：`1883`
+
+   - **用户名**：与步骤 5.2 中的用户名相同
 
 2. 添加订阅：
 
@@ -307,6 +311,8 @@ WHERE values.temperature > 80
    在「**动作**」模块点击「**添加**」，选择「**MQTT**」：
 
    - 服务器地址：`broker.emqx.io:1883`
+
+   - 用户名：与步骤 5.2 中的用户名相同
 
    - 主题：`factory/alerts/high-temperature`
 

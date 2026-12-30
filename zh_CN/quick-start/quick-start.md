@@ -134,6 +134,7 @@ docker exec -it neuronex telnet 127.0.0.1 502
 | --- | --- |
 | 服务器地址 | `broker.emqx.io`（EMQX 公共 Broker） |
 | 服务器端口 | `1883` |
+| 用户名 | `<your-username>`。请使用唯一且难以猜测的用户名，例如一个较长的随机字符串，并在所有需要互相收发消息的客户端中使用同一用户名。 |
 
 提交后应用卡片进入 **运行中** 状态。
 
@@ -150,7 +151,7 @@ docker exec -it neuronex telnet 127.0.0.1 502
 
 ### 在 MQTT 客户端验证
 
-打开 MQTTX，新建连接（Host `broker.emqx.io`，Port `1883`），订阅上一步记下的主题：
+打开 MQTTX，新建连接（Host `broker.emqx.io`，Port `1883`，用户名与 MQTT 应用中的相同），订阅上一步记下的主题：
 
 ![mqttx](./_assets/mqttx.png)
 

@@ -207,7 +207,9 @@ You will see the real-time values of each tag.
 
    - Client **ID**: `neuron-client-001` (optional)
 
-   - Username/Password: Leave blank (public broker requires no authentication)
+   - Username: `<your-username>`. Use a unique, hard-to-guess username, for example a long random string, and use the same username in all clients that need to exchange messages.
+
+   - Password: Leave blank (public broker requires no authentication)
 
 2. Click "**Submit**", and the application status will change to "**Running**".
 
@@ -236,6 +238,8 @@ Use the **MQTTX** client to verify that data is successfully published to the **
    - **Host**: `broker.emqx.io`
 
    - **Port**: `1883`
+
+   - **Username**: The same username as in step 5.2
 
 2. Add subscription:
 
@@ -306,6 +310,8 @@ WHERE values.temperature > 80
    Click "**Add**" in the "**Actions**" module, select "**MQTT**":
 
    - Server Address: `broker.emqx.io:1883`
+
+   - Username: The same username as in step 5.2
 
    - Topic: `factory/alerts/high-temperature`
 

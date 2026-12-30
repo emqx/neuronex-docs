@@ -218,7 +218,10 @@ INSERT INTO DeviceData (Time, DeviceName, Current, Voltage) VALUES ('2025-07-23 
 
 首先我们需要先创建一个 MQTT 连接器，在 EMQX Neuron 的**数据处理->配置** 页面，创建连接器，选择 MQTT 连接器，填写以下信息:
 
-- **Broker 地址**: `tcp://broker.emqx.io:1883`，其他使用默认值即可。
+- **Broker 地址**: `tcp://broker.emqx.io:1883`
+- **用户名**: `<your-username>`。请使用唯一且难以猜测的用户名，例如一个较长的随机字符串，并在所有需要互相收发消息的客户端中使用同一用户名。
+
+其他使用默认值即可。
 
 ![mysql](./_assets/mqtt-connector-2-zh.png)
 ![mysql](./_assets/mqtt-connector-1-zh.png)
@@ -244,7 +247,7 @@ MQTT 动作配置如下，连接器选择我们刚创建的连接器`mqtt1`，**
 
 ![mysql](./_assets/mqtt-sink-rule-zh.png)
 
-我们可以通过 MQTTX 客户端，订阅主题 `topic/mysql`，查看数据是否被发送到 EMQX 中。首先我们向数据库中继续插入多条数据。
+我们可以通过 MQTTX 客户端（连接到 `broker.emqx.io`，用户名与连接器中的相同），订阅主题 `topic/mysql`，查看数据是否被发送到 EMQX 中。首先我们向数据库中继续插入多条数据。
 
 ```sql
 INSERT INTO DeviceData (Time, DeviceName, Current, Voltage) VALUES ('2025-07-23 09:00:30', 'moter_c', 601, 701);

@@ -48,7 +48,7 @@ EMQX Neuron 做了兼容性处理，支持从老版本 EMQX Neuron 导出规则�
 
 开始动手操作之前，需要准备以下环境：
 
-- MQTT broker 用于数据传输。本教程使用位于 `tcp://broker.emqx.io:1883` 的 MQTT 服务器， `broker.emqx.io` 是一个由 [EMQ](https://www.emqx.cn/) 提供的公有 MQTT 服务器。
+- MQTT broker 用于数据传输。本教程使用位于 `tcp://broker.emqx.io:1883` 的 MQTT 服务器， `broker.emqx.io` 是一个由 [EMQ](https://www.emqx.cn/) 提供的公有 MQTT 服务器。请在 MQTT Sink 和 MQTT 客户端中设置用户名，例如 `<your-username>`。请使用唯一且难以猜测的用户名，例如一个较长的随机字符串，并在所有需要互相收发消息的客户端中使用同一用户名。
 - MQTT 客户端用于观察结果，例如 [MQTTX](https://mqttx.app/)
 - 模式 .so 文件。EMQX Neuron 支持动态解析和静态解析两种方式：动态解析只需在注册模式时上传 proto 文件；对解析性能要求更高时可采用静态解析，需要先编译一个解析插件，见[开发静态解析插件](#开发静态解析插件)。
 

@@ -32,13 +32,14 @@ SELECT pressure + 1 AS pressure FROM neuronStream
 | --- | --- |
 | MQTT 服务器地址 | `broker.emqx.io` |
 | 端口 | `1883` |
+| 用户名 | `<your-username>`。请使用唯一且难以猜测的用户名，例如一个较长的随机字符串，并在所有需要互相收发消息的客户端中使用同一用户名。 |
 | MQTT 主题 | 用动态主题 <code v-pre>{{.node_name}}/{{.group_name}}</code>，结果会按来源自动分主题 |
 
 提交后规则开始运行。
 
 ## 第 4 步 · 查看结果
 
-本例中数据来自 `modbus-tcp` 节点的 `group-1` 组，所以动态主题解析为 `modbus-tcp/group-1`。用 MQTTX 订阅这个主题：
+本例中数据来自 `modbus-tcp` 节点的 `group-1` 组，所以动态主题解析为 `modbus-tcp/group-1`。用 MQTTX 连接到 `broker.emqx.io`（用户名与动作中的相同），订阅这个主题：
 
 ![mqtt-result](./_assets/mqtt-result.png)
 

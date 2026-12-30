@@ -46,7 +46,7 @@ MQTT 反控允许任何支持 MQTT 协议的客户端程序向 MQTT Broker 的�
 
 **2）配置北向 MQTT 应用**
 
-在 EMQX Neuron 新建北向 MQTT 应用，在应用配置项中，可使用默认**写请求主题** `/neuron/HgihrB/write/req`和**写响应主题** `/neuron/HgihrB/write/resp`，进行 MQTT 反控指令的接收，见下图。在本例中使用 EMQ 提供的公共 MQTT 服务器 `broker.emqx.io` 作为 MQTT Broker。
+在 EMQX Neuron 新建北向 MQTT 应用，在应用配置项中，可使用默认**写请求主题** `/neuron/HgihrB/write/req`和**写响应主题** `/neuron/HgihrB/write/resp`，进行 MQTT 反控指令的接收，见下图。在本例中使用 EMQ 提供的公共 MQTT 服务器 `broker.emqx.io` 作为 MQTT Broker。请将**用户名**设置为你自己的用户名，例如 `<your-username>`。请使用唯一且难以猜测的用户名，例如一个较长的随机字符串，并在所有需要互相收发消息的客户端中使用同一用户名。
 
 ![mqtt-control-2-zh](./_assets/mqtt-control-2-zh.png)
 
@@ -56,7 +56,7 @@ MQTT 反控允许任何支持 MQTT 协议的客户端程序向 MQTT Broker 的�
 
 **4）MQTTX 配置**
 
-在 MQTTX 添加一个新的连接，接入公共 MQTT 服务器 `broker.emqx.io`。
+在 MQTTX 添加一个新的连接，接入公共 MQTT 服务器 `broker.emqx.io`，**用户名**与北向 MQTT 应用中的相同。
 
 ![mqtt-control-3](./_assets/mqtt-control-3.png)
 
